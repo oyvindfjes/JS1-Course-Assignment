@@ -367,6 +367,19 @@ p, li, a {
 
 
 }
+.language-picker .goog-te-gadget {
+  font: inherit;
+  color: inherit;
+}
+
+.language-picker .goog-te-combo {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  padding: 0;
+}
 
 /*Tablet and small desktop*/
 

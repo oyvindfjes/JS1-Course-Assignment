@@ -1,63 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="desciption" content="The homepage for Rainydays clothing">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="desciption" content="The homepage for Rainydays clothing" />
     <title>Rainy Days - Home</title>
-    <link rel="stylesheet" href="src/css/styles.css">
-    <script src="https://kit.fontawesome.com/e476aa0c08.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="src/css/styles.css" />
+    <script
+      src="https://kit.fontawesome.com/e476aa0c08.js"
+      crossorigin="anonymous"
+    ></script>
     <script src="js/main.js" defer></script>
   </head>
   <body>
     <header class="header">
-        <nav>
-          <ul class="main-header-menu">
-            <li><a href="index.html"><img class="logo" src="images/rainy-days-logo.png" alt="Rainy Days Logo"></a></li>
-            <li><a class="header-menu-text" href="products.html">Jackets</a></li>
-            <li><a class="header-menu-text">Equipment</a></li>
-            <li><a class="header-menu-text">Kids</a></li>
-            <li><a class="header-menu-text">Our Mission</a></li>
-          </ul>
-        </nav>
-        <div class="user-actions">
-            <i class="fa-solid fa-cart-shopping"></i>
-            <span id="cart-count">0</span>
-            <p>Sign in</p>
-        </div>    
+      <nav>
+        <ul class="main-header-menu">
+          <li>
+            <a href="index.html"
+              ><img
+                class="logo"
+                src="images/rainy-days-logo.png"
+                alt="Rainy Days Logo"
+            /></a>
+          </li>
+          <li><a class="header-menu-text" href="products.html">Jackets</a></li>
+          <li><a class="header-menu-text">Equipment</a></li>
+          <li><a class="header-menu-text">Kids</a></li>
+          <li><a class="header-menu-text">Our Mission</a></li>
+        </ul>
+      </nav>
+      <div class="user-actions">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span id="cart-count">0</span>
+        <p>Sign in</p>
+      </div>
     </header>
     <main>
       <section class="welcome-section">
         <h1 class="welcome">Welcome to Rainydays</h1>
         <p class="welcome-text">Your adventure starts here</p>
       </section>
-      
-      <h1 class="autumn-favorites-h1">Autumn Favorites</h1>
-      
 
-        <section class="page-content" id="page-content-home"></section>
-        
-        <div id="cart-overlay" class="cart-overlay"></div>
-        <div id="cart-sidebar" class="cart-sidebar">
-          <div class="cart-header">
-            <h2>Your Cart</h2>
-            <button id="close-cart" class="close-cart">X</button>
-          </div>
-          <div id="cart-sidebar-content" class="cart-sidebar-content">
-    
-          </div>
+      <h1 class="autumn-favorites-h1">Autumn Favorites</h1>
+
+      <section class="page-content" id="page-content-home"></section>
+
+      <div id="cart-overlay" class="cart-overlay"></div>
+      <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+          <h2>Your Cart</h2>
+          <button id="close-cart" class="close-cart">X</button>
         </div>
-    
+        <div id="cart-sidebar-content" class="cart-sidebar-content"></div>
+      </div>
     </main>
-    
+
     <footer>
       <p>Contact</p>
       <p>Join Our Team</p>
       <p>Privacy Policy</p>
       <p>Help</p>
       <p>Change location</p>
-      <p>Language</p>
+      <p class="language-picker">
+        <span id="google_translate_element"></span>
+      </p>
     </footer>
+    <script
+      type="text/javascript"
+      src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"
+    ></script>
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement(
+          { pageLanguage: "en" },
+          "google_translate_element"
+        );
+      }
+    </script>
   </body>
 </html>
-
