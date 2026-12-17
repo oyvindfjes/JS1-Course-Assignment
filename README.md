@@ -8,10 +8,6 @@ functions — fetching products from an API and rendering them dynamically.
 
 https://oyvindfjes.github.io/JS1-Course-Assignment/
 
-## Screenshot
-
-![Screenshot of the Rainy Days home page](images/screenshot-home.png)
-
 ## Technologies used
 
 - JavaScript (Vanilla)
